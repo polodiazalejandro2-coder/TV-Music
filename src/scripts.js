@@ -96,6 +96,7 @@ function startAudioVisualizer() {
 function setPlayButton(isPlaying) {
     playPauseButton.textContent = isPlaying ? '❚❚' : '▶';
     playPauseButton.setAttribute('aria-label', isPlaying ? 'Pausar' : 'Reproducir');
+    document.body.classList.toggle('is-playing', isPlaying);
     if (isPlaying) {
         startProgress();
     } else {
